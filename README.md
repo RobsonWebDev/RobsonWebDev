@@ -167,7 +167,7 @@ Centro Universitário UniFatecie | Em andamento — previsão de conclusão: 202
 
 <div align="center">
 
-  ![Snake animation](https://raw.githubusercontent.com/RobsonWebDev/RobsonWebDev/output/github-contribution-grid-snake.svg)
+  ![Snake animation](https://github.com/RobsonWebDev/RobsonWebDev/blob/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
