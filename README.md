@@ -149,27 +149,6 @@ Faculdade Líbano | Em andamento — previsão de conclusão: 2027
 **Bacharelado em Ciências Contábeis**  
 Centro Universitário UniFatecie | Em andamento — previsão de conclusão: 2029
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <img height="180em" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
-
-  <img height="180em" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas"/>
-
-</div>
-
----
-
-## 🐍 Contribuições
-
-<div align="center">
-
-  ![Snake animation](https://github.com/RobsonWebDev/RobsonWebDev/blob/output/github-contribution-grid-snake-dark.svg)
-
-</div>
 
 ---
 
