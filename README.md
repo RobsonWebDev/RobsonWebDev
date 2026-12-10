@@ -29,7 +29,6 @@ Atualmente, direciono meus estudos e projetos para o desenvolvimento de soluçõ
 **Banco de dados**
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Oracle DB](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Programação, Automação(RPA) e Análise de Dados**
@@ -46,7 +45,7 @@ Atualmente, direciono meus estudos e projetos para o desenvolvimento de soluçõ
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) 
-![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-D8C8F0?style=for-the-badge&logo=microsoft&logoColor=white)
 
 **Desenvolvimento e versionamento**
 
