@@ -75,7 +75,21 @@ Busco aplicar esses conhecimentos em projetos que representem desafios reais de 
 
 Projetos práticos desenvolvidos com foco em soluções de dados, qualidade técnica, documentação e aplicação de conceitos utilizados no ambiente corporativo.
 
+### 01. Pipeline de Dados Operacionais Automatizado
 
+**Data Engineering | ETL | Python | SFTP | SQL Server | Pandas**
+
+Pipeline de automação para coleta, tratamento e consolidação de bases operacionais, integrando arquivos disponibilizados em servidor SFTP a processos de processamento no SQL Server.
+
+**Principais objetivos:**
+- Automação da extração de arquivos CSV via SFTP.
+- Desenvolvimento de processos ETL com Python.
+- Implementação de rotinas de coleta D0 e D1.
+- Tratamento, padronização e consolidação de bases com Pandas.
+- Integração com SQL Server para execução automatizada de Stored Procedures.
+- Estrutura modular para processamento e atualização de dados.
+
+#### 🔗 **Repositório:** [Acessar projeto](https://github.com/RobsonWebDev/PipelineDadosOperacionaisAutomatizado)
 ---
 
 ## 🎓 Formação acadêmica
