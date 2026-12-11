@@ -15,17 +15,17 @@ jobs:
     name: Generate GitHub Snake
     runs-on: ubuntu-latest
 
+    # Configuração aplicada desde o início do job
+    env:
+      GIT_DEFAULT_HASH: sha256
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Check repository hash format
+      - name: Check Git Object Format
         run: |
           git rev-parse --show-object-format
-
-      - name: Configure Git hash format
-        run: |
-          git config --global init.defaultObjectFormat sha256
 
       - name: Generate Contribution Snake
         uses: Platane/snk@v3
