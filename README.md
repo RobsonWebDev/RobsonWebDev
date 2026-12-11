@@ -101,6 +101,30 @@ Faculdade Líbano | Em andamento — previsão de conclusão: 2027
 **Bacharelado em Ciências Contábeis**  
 Centro Universitário UniFatecie | Em andamento — previsão de conclusão: 2029
 
+---
+
+## 🐍 Contribuições
+
+<div align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RobsonWebDev/RobsonWebDev/output/github-contribution-grid-snake-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RobsonWebDev/RobsonWebDev/output/github-contribution-grid-snake.svg">
+      <img alt="Snake animation" src="https://raw.githubusercontent.com/RobsonWebDev/RobsonWebDev/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <a href="https://github.com/RobsonWebDev">
+      <img src="https://github-readme-stats-eight-lime.vercel.app/api?username=RobsonWebDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&cache_seconds=1800&v=fix" height="170" alt="Stats do Robson" />
+      <img src="https://github-readme-stats-eight-lime.vercel.app/api/top-langs/?username=RobsonWebDev&theme=tokyonight&count_private=true&hide=HTML,CSS&cache_seconds=1800&v=fix" height="170" alt="Linguagens Mais Usadas" />
+  </a>
+</div>
+
 
 ---
 
