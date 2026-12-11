@@ -1,25 +1,27 @@
-name: Generate Datas
+name: Deploy GitHub Pages
 
 on:
-  schedule: # Executa a cada 12 horas
-    - cron: "0 */12 * * *"
-  workflow_dispatch: # Permite rodar manualmente na aba Actions
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  build:
-    name: Jobs to update datas
+  deploy:
     runs-on: ubuntu-latest
-    steps:
-      # Snake Animation
-      - uses: Platane/snk@v3
-        id: snake-gif
-        with:
-          github_user_name: fdsantos94
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Mantenha aqui as etapas que geram a pasta dist
+
+      - name: Deploy
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
