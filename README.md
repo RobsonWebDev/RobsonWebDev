@@ -71,7 +71,7 @@ Busco aplicar esses conhecimentos em projetos que representem desafios reais de 
 
 ---
 
-## 🚀 Projetos em destaque (Em Breve)
+## 🚀 Projetos em destaque (Em Desenvolvimento)
 
 Projetos práticos desenvolvidos com foco em soluções de dados, qualidade técnica, documentação e aplicação de conceitos utilizados no ambiente corporativo.
 
@@ -89,7 +89,30 @@ Pipeline de automação para coleta, tratamento e consolidação de bases operac
 - Integração com SQL Server para execução automatizada de Stored Procedures.
 - Estrutura modular para processamento e atualização de dados.
 
-#### 🔗 **Repositório:** [Acessar projeto](https://github.com/RobsonWebDev/PipelineDadosOperacionaisAutomatizado)
+<h4>🔗 Repositório: <a href="https://github.com/RobsonWebDev/PipelineDadosOperacionaisAutomatizado">Acessar projeto</a></h4>
+<br>
+
+### 02. DataFlow Finance — Pipeline de Dados Financeiros
+
+**Data Engineering | ETL/ELT | Python | API REST | Pandas | SQL Server | Power BI**
+
+Pipeline de Engenharia de Dados desenvolvido para automatizar a extração, processamento e armazenamento de dados financeiros provenientes da API Frankfurter, utilizando Python e SQL Server. O projeto implementa uma arquitetura inspirada no conceito Medallion Architecture, com separação dos dados em camadas Bronze e Prata, visando qualidade, organização e rastreabilidade das informações.
+
+**Principais objetivos:**
+
+- Integração com API REST (Frankfurter) para extração de séries históricas de taxas de câmbio.
+- Automação da coleta e armazenamento dos dados em formato JSON.
+- Processamento e exportação de dados estruturados utilizando Pandas.
+- Implementação da camada Bronze no SQL Server para persistência dos dados brutos.
+- Desenvolvimento da camada Prata com transformação, tipagem e enriquecimento dos dados por atributos temporais.
+- Automação da carga e execução de Stored Procedures utilizando Python e PyODBC.
+- Implementação de auditoria para monitoramento de execuções, volume processado e tempo de processamento.
+- Preparação de uma estrutura analítica para disponibilização dos dados no Power BI.
+
+<h4>🔗 Repositório: <a href="https://github.com/RobsonWebDev/DataFlowFinance">Acessar projeto</a></h4>
+
+<h4> Status: Em desenvolvimento. </h4>
+
 ---
 
 ## 🎓 Formação acadêmica
