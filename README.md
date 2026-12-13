@@ -90,9 +90,29 @@ Pipeline de automação para coleta, tratamento e consolidação de bases operac
 - Estrutura modular para processamento e atualização de dados.
 
 <h4>🔗 Repositório: <a href="https://github.com/RobsonWebDev/PipelineDadosOperacionaisAutomatizado">Acessar projeto</a></h4>
+
 <br>
 
-### 02. DataFlow Finance — Pipeline de Dados Financeiros
+### 02. Relatório Operacional BKO — Dashboard de Produtividade e Automação em VBA
+
+**Business Intelligence | Excel | VBA | UI/UX Design | Análise Operacional | SLA & Quartis**
+
+Relatório gerencial em Excel desenvolvido para acompanhar a produtividade e o cumprimento de SLA da operação de backoffice, combinando arquitetura visual focada em experiência do usuário com automações em VBA. O projeto integra visão executiva consolidada e detalhamento analítico dinâmico para apoiar a tomada de decisão operacional.
+
+**Principais objetivos:**
+
+* Estruturação de interface navegável com **Capa**, **Dashboard**, **Analítico**, **Cancelados** e **Glossário**.
+* Automação de transições de telas e abas no Dashboard (**Diário**, **One Page**, **Operador** e **Semanal**) com apoio de macros VBA.
+* Implementação de painel de filtros interativos por campanha, canal, semana, datas e agente de backoffice.
+* Monitoramento de indicadores de volume, percentuais, casos em aberto, faixas de SLA (até 24h, 48h, 72h e acima de 72h), evolução diária/semanal e ranking por agente.
+* Automação no módulo **Analítico** para ocultar e exibir blocos de colunas de indicadores e alternar entre as visões **Analítico** e **Quartil** (Q1 a Q4).
+* Padronização de layout e experiência visual para facilitar a leitura gerencial e a análise operacional diária.
+
+<h4>🔗 Repositório: <a href="https://github.com/RobsonWebDev/RelatorioOperacionalComDashboard">Acessar projeto</a></h4>
+
+<br>
+
+### 03. DataFlow Finance — Pipeline de Dados Financeiros
 
 **Data Engineering | ETL/ELT | Python | API REST | Pandas | SQL Server | Power BI**
 
